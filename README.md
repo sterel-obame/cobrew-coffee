@@ -1,50 +1,91 @@
-# Welcome to your Expo app 👋
+## ☕ Cobrew Coffee
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Une application moderne de livraison de café, simple, rapide et intuitive.**  
+Développée avec **React Native (Expo)** et **NestJS**, elle permet de commander ton café préféré, de choisir ton mode de paiement et de le recevoir chaud à ta porte.
 
-## Get started
+---
 
-1. Install dependencies
+### 🏷️ Badges & Technologies principales
 
-   ```bash
-   npm install
-   ```
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📸 Aperçu de l’application
 
-In the output, you'll find options to open the app in a
+### 🖼️ Interface principale
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+| ![Écran d’accueil](assets/images/home.webp) | ![Menu principal](assets/images/brew-1.webp) | ![Détails du café](assets/images/brew-2.webp) |
+|:--:|:--:|:--:|
+| Accueil | Menu principal | Détails café |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+| ![Panier de commande](assets/images/shop.webp) | ![Choix de la carte](assets/images/card.webp) | ![Confirmation de commande](assets/images/machine.png) |
+|:--:|:--:|:--:|
+| Panier | Paiement | Confirmation |
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🔐 Simulation d’authentification utilisateur
+
+| ![Connexion utilisateur](assets/videos/auth-1.gif) | ![Inscription utilisateur](assets/videos/auth-2.gif) |
+|:--:|:--:|
+| Connexion | Inscription |
+
+---
+
+## ☕ Simulation de commande d’un café
+
+| ![Choix du café](assets/videos/achat-1.gif) | ![Paiement de la commande](assets/videos/achat-2.gif) | ![Confirmation et livraison](assets/videos/achat-3.gif) |
+|:--:|:--:|:--:|
+| Choix du café | Paiement | Livraison |
+
+---
+
+## 📱 Description
+
+**Cobrew Coffee** est une application mobile pensée pour les amateurs de café qui veulent commander rapidement depuis leur smartphone.  
+L’utilisateur se connecte, parcourt le menu, sélectionne ses cafés et accessoires préférés, ajoute ses produits au panier, puis valide sa commande.  
+
+💳 **Modes de paiement :**  
+- Paiement **en ligne** via **Stripe** ou **PayPal**  
+- Paiement **en espèces** à la livraison  
+
+**Une expérience fluide, un design raffiné et un service rapide pour savourer son café en toute simplicité.**
+
+---
+
+## 🧩 Technologies utilisées
+
+| Technologie | Rôle |
+|--------------|------|
+| **React Native (Expo)** | Développement mobile multiplateforme |
+| **TypeScript** | Typage statique et fiabilité du code |
+| **Node.js (NestJS)** | Backend robuste et modulaire |
+| **Context API** | Gestion globale de l’état de l’application |
+| **Stripe & PayPal** | Intégration des paiements sécurisés |
+| **Figma** | Conception UI/UX professionnelle |
+
+---
+
+## 🚀 Installation & Lancement
 
 ```bash
-npm run reset-project
-```
+# Cloner le dépôt
+git clone https://github.com/sterel-obame/cobrew-coffee.git
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# Installer les dépendances côté mobile
+cd cobrew-coffee
+npm install
 
-## Learn more
+# Lancer le projet Expo
+npx expo start
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
